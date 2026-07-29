@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What is a Document class in our course material?",
+    "precision": 0.6,
+    "recall": 1.0
+  },
+  {
+    "question": "What are some examples of fine-tuning an LLM to become your twin?",
+    "precision": 0.4,
+    "recall": 1.0
+  },
+  {
+    "question": "What is preference alignment, as mentioned in our course material?",
+    "precision": 1.0,
+    "recall": 1.0
+  },
+  {
+    "question": "How does AdaFactor work, according to our course material?",
+    "precision": 0.0,
+    "recall": 1.0
+  },
+  {
+    "question": "What are the steps involved in implementing a CI/CD pipeline according to our course material?",
+    "precision": 0.4,
+    "recall": 1.0
+  },
+  {
+    "question": "What does the Document class include according to our course material?",
+    "precision": 0.4,
+    "recall": 1.0
+  },
+  {
+    "question": "How can we fine-tune an LLM for social media content creation?",
+    "precision": 0.8,
+    "recall": 1.0
+  },
+  {
+    "question": "What is the purpose of preference alignment as described in our course material?",
+    "precision": 0.6,
+    "recall": 1.0
+  },
+  {
+    "question": "What is AdaFactor, and why might it be useful?",
+    "precision": 0.2,
+    "recall": 1.0
+  },
+  {
+    "question": "What does the Document class represent according to our course material?",
+    "precision": 0.2,
+    "recall": 1.0
+  }
+]
